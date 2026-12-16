@@ -8,7 +8,7 @@ Camila reviews every case herself before anything is signed. The first read of y
 
 ## What this plugin does
 
-It connects Claude to the GetBrazilVisa server at https://api.getbrazilvisa.com/mcp. It runs nothing on your computer and has no hooks.
+It connects Claude to the GetBrazilVisa server at https://api.getbrazilvisa.com/mcp. It runs nothing on your computer.
 
 ## Sign-in and data
 
