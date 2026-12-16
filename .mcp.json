@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "getbrazilvisa": {
+      "type": "http",
+      "url": "https://api.getbrazilvisa.com/mcp"
+    }
+  }
+}

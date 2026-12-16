@@ -1,0 +1,26 @@
+{
+  "name": "getbrazilvisa",
+  "owner": {
+    "name": "GetBrazilVisa",
+    "email": "hassanyassine@getbrazilvisa.com"
+  },
+  "metadata": {
+    "description": "The GetBrazilVisa plugin for Claude: Brazil visas, filed by a licensed immigration lawyer."
+  },
+  "plugins": [
+    {
+      "name": "getbrazilvisa",
+      "source": "./",
+      "description": "Brazil visas (digital nomad, retirement, family, investor), filed by a licensed immigration lawyer.",
+      "version": "1.0.0",
+      "author": {
+        "name": "GetBrazilVisa",
+        "email": "hassanyassine@getbrazilvisa.com"
+      },
+      "homepage": "https://getbrazilvisa.com/assistants",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["brazil", "visa", "immigration", "digital nomad", "residency", "legal"]
+    }
+  ]
+}

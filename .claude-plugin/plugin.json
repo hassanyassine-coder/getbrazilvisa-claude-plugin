@@ -1,0 +1,24 @@
+{
+  "name": "getbrazilvisa",
+  "displayName": "GetBrazilVisa",
+  "version": "1.0.0",
+  "description": "Brazil visas (digital nomad, retirement, family, investor), filed by a licensed immigration lawyer.",
+  "author": {
+    "name": "GetBrazilVisa",
+    "email": "hassanyassine@getbrazilvisa.com",
+    "url": "https://getbrazilvisa.com"
+  },
+  "homepage": "https://getbrazilvisa.com/assistants",
+  "repository": "https://github.com/hassanyassine-coder/getbrazilvisa-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "brazil",
+    "visa",
+    "immigration",
+    "digital nomad",
+    "residency",
+    "legal"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://getbrazilvisa.com/privacy"
+}
