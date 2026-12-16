@@ -1,7 +1,7 @@
 {
   "name": "getbrazilvisa",
   "displayName": "GetBrazilVisa",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Brazil visas (digital nomad, retirement, family, investor), filed by a licensed immigration lawyer.",
   "author": {
     "name": "GetBrazilVisa",

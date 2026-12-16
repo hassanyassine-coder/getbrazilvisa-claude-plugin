@@ -6,26 +6,9 @@ An intake and case-tracking assistant for Brazil visas. Find the right visa (the
 
 Camila reviews every case herself before anything is signed. The first read of your answers is automatic and says so. Nothing here is legal advice until Camila takes your case.
 
-## What this plugin contains
+## What this plugin does
 
-One file that matters: `.mcp.json`, which connects Claude to the GetBrazilVisa remote MCP server at `https://api.getbrazilvisa.com/mcp` (streamable HTTP). The plugin runs no local code, installs no packages and has no hooks.
-
-## Install
-
-In Claude Code:
-
-```
-/plugin marketplace add hassanyassine-coder/getbrazilvisa-claude-plugin
-/plugin install getbrazilvisa@getbrazilvisa
-```
-
-Then run `/mcp` to see the `getbrazilvisa` server and sign in when you want to work on your own case.
-
-Prefer to add the server by hand? Any MCP client that supports remote servers can use:
-
-```json
-{"mcpServers":{"getbrazilvisa":{"url":"https://api.getbrazilvisa.com/mcp"}}}
-```
+It connects Claude to the GetBrazilVisa server at https://api.getbrazilvisa.com/mcp. It runs nothing on your computer and has no hooks.
 
 ## Sign-in and data
 
